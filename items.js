@@ -3,7 +3,7 @@
    Use null for an unverified price. discountPercent adds a supplied discount
    without inventing a comparison price. Groups add a subtle border and
    an optional note. mobileBeforeGroup moves a gift on two-column screens. */
-window.CHRISTMAS_LIST = {
+window.BIRTHDAY_LIST = {
   "currency": "USD",
   "locale": "en-US",
   "samples": false,
@@ -54,14 +54,14 @@ window.CHRISTMAS_LIST = {
       "name": "NEEWER ER1 motorized slider",
       "brand": "NEEWER",
       "category": "Photo & video",
-      "price": 329.99,
+      "price": 289.99,
       "image": "assets/neewer-slider.jpg",
       "imageAlt": "NEEWER ER1-80 carbon fiber motorized camera slider with its NP-F750 battery and accessories",
       "url": "https://www.amazon.com/dp/B0FXF9NQP5?th=1",
       "store": "Amazon",
       "info": "Choose 80 cm. For smooth camera moves and time-lapses.",
       "color": "#e6e9e1",
-      "salePrice": 246.99
+      "favorite": true
     },
     {
       "id": "keyboard",
@@ -89,7 +89,8 @@ window.CHRISTMAS_LIST = {
       "url": "https://www.amazon.com/dp/B08M9NGPHH?th=1",
       "store": "Amazon",
       "info": "Choose Black. An adjustable aluminum stand to raise the laptop screen to help posture.",
-      "color": "#e8ece5"
+      "color": "#e8ece5",
+      "salePrice": 35.99
     },
     {
       "id": "tripod",
@@ -103,8 +104,7 @@ window.CHRISTMAS_LIST = {
       "url": "https://www.amazon.com/dp/B0H3PDYRP1",
       "store": "Amazon",
       "info": "Carbon fiber with the fluid video head and Arca-type quick-release plate.",
-      "color": "#e9e6df",
-      "salePrice": 107.09
+      "color": "#e9e6df"
     },
     {
       "id": "sd-card",
@@ -131,6 +131,8 @@ window.CHRISTMAS_LIST = {
       "store": "Amazon",
       "info": "Choose the 128GB 3-pack. Used for my drone and X4",
       "color": "#ece9e1",
+      "discountPercent": 10,
+      "salePrice": 80.99
     },
     {
       "id": "watch",
@@ -142,10 +144,9 @@ window.CHRISTMAS_LIST = {
       "imageAlt": "Light grey CMF Watch 3 Pro smartwatch",
       "url": "https://www.amazon.com/dp/B0F66VB1SV?th=1",
       "store": "Amazon",
-      "info": "Light Grey. Literally the main reason I want this is because my current watch has the annoyingly loud buzz vibration and it's so loud and so annoying",
+      "info": "Choose Light Grey. Literally the main reason I want this is because my current watch has the annoyingly loud buzz vibration",
       "color": "#e8ece5",
-      "discountPercent": 30,
-      "salePrice": 55
+      "discountPercent": 30
     },
     // {
     //   "id": "earbuds",
