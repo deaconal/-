@@ -3,7 +3,7 @@
    Use null for an unverified price. discountPercent adds a supplied discount
    without inventing a comparison price. Groups add a subtle border and
    an optional note. mobileBeforeGroup moves a gift on two-column screens. */
-window.BIRTHDAY_LIST = {
+window.CHRISTMAS_LIST = {
   "currency": "USD",
   "locale": "en-US",
   "samples": false,
@@ -61,7 +61,6 @@ window.BIRTHDAY_LIST = {
       "store": "Amazon",
       "info": "Choose 80 cm. For smooth camera moves and time-lapses.",
       "color": "#e6e9e1",
-      "favorite": true
     },
     {
       "id": "keyboard",
@@ -104,7 +103,7 @@ window.BIRTHDAY_LIST = {
       "url": "https://www.amazon.com/dp/B0H3PDYRP1",
       "store": "Amazon",
       "info": "Carbon fiber with the fluid video head and Arca-type quick-release plate.",
-      "color": "#e9e6df"
+      "color": "#e9e6df",
     },
     {
       "id": "sd-card",
@@ -131,8 +130,6 @@ window.BIRTHDAY_LIST = {
       "store": "Amazon",
       "info": "Choose the 128GB 3-pack. Used for my drone and X4",
       "color": "#ece9e1",
-      "discountPercent": 10,
-      "salePrice": 80.99
     },
     {
       "id": "watch",
@@ -144,9 +141,10 @@ window.BIRTHDAY_LIST = {
       "imageAlt": "Light grey CMF Watch 3 Pro smartwatch",
       "url": "https://www.amazon.com/dp/B0F66VB1SV?th=1",
       "store": "Amazon",
-      "info": "Choose Light Grey. Literally the main reason I want this is because my current watch has the annoyingly loud buzz vibration",
+      "info": "Light Grey. Literally the main reason I want this is because my current watch has the annoyingly loud buzz vibration and it's so loud and so annoying",
       "color": "#e8ece5",
-      "discountPercent": 30
+      "discountPercent": 30,
+      "salePrice": 55
     },
     // {
     //   "id": "earbuds",
@@ -188,6 +186,7 @@ window.BIRTHDAY_LIST = {
     //   "info": "Choose 9.8"+arm only. Used to clamp cameras, lights, microphones, etc onto a desk or other surface.",
     //   "color": "#eeece6",
     // },
+    // Add a power bank!!
     {
       "id": "usb-adapter",
       "name": "Apple USB-C to USB adapter",
