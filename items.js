@@ -143,8 +143,6 @@ window.CHRISTMAS_LIST = {
       "store": "Amazon",
       "info": "Light Grey. Literally the main reason I want this is because my current watch has the annoyingly loud buzz vibration and it's so loud and so annoying",
       "color": "#e8ece5",
-      "discountPercent": 30,
-      "salePrice": 55
     },
     // {
     //   "id": "earbuds",
@@ -207,7 +205,7 @@ window.CHRISTMAS_LIST = {
       "brand": "BAMBU LAB",
       "category": "Making things",
       "price": 23.98,
-      "salePrice": 21.58,
+      "salePrice": 22.78,
       "image": "assets/hotends-kit.jpg",
       "imageAlt": "Bambu Lab A1 Series 0.2 mm and 0.6 mm hotends",
       "url": "https://us.store.bambulab.com/products/multi-size-hotends-kit?id=759184871234007093",
@@ -228,7 +226,6 @@ window.CHRISTMAS_LIST = {
       "store": "Bambu Lab",
       "info": "Choose Black (10101), 1 kg, Filament with spool.",
       "color": "#e9e7e1",
-      "salePrice": 11.69,
     },
     {
       "id": "filament-white",
@@ -243,7 +240,6 @@ window.CHRISTMAS_LIST = {
       "store": "Bambu Lab",
       "info": "Choose Ivory White (11100), 1 kg, Filament with spool.",
       "color": "#eeece6",
-      "salePrice": 12.34,
     },
     {
       "id": "filament-grey",
@@ -257,8 +253,7 @@ window.CHRISTMAS_LIST = {
       "url": "https://us.store.bambulab.com/products/pla-basic-filament?id=40475106869384",
       "store": "Bambu Lab",
       "info": "Choose Blue Grey (10602), 1 kg, Refill. Get the normal filament refill without a spool.",
-      "color": "#e7e9e4",
-      "salePrice": 9.74,
+      "color": "#e7e9e4"
     }
   ]
 };
