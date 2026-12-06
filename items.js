@@ -92,6 +92,19 @@ window.CHRISTMAS_LIST = {
       "salePrice": 35.99
     },
     {
+      "id": "power-bank",
+      "name": "Anker Nano Power bank",
+      "brand": "ANKER",
+      "category": "Power & charging",
+      "price": 49.99,
+      "image": "assets/power-bank.jpg",
+      "imageAlt": "Anker Nano Power bank with its charging cable",
+      "url": "https://www.amazon.com/Anker-Portable-Charger-Compatible-MacBook/dp/B0C9CJKCH3/ref=sr_1_1?crid=394HHVH7396ST&dib=eyJ2IjoiMSJ9.EP3hWaW2SNIFt0i9-Ktgdxv4N3FQDzuPGS62IwP4UUlwwvDEaNCADZv6gcXOi_HDph7qFDXX51nO1qk7X1P5O0k73yF-ZruPgNv7RhTTqtRj2Monb4gS1gKAlZqVyl8XIT5MZxj2g-NwYRQyp8vhfzekU6amlO2_OKjClp9XpPzYbvV6z60a2ZQEX2ISWvVG_D15UIJibloheZei-GF1ukDGTCezaCJ0K5iR-nQb7Og.JhwvXR9a-Inh7roX_6M0z_r2YaVX85zfbtHAUCo7wOs&dib_tag=se&keywords=Anker%2BNano%2BPower%2BBank%2B(30W%2C%2BBuilt-In%2BUSB-C%2BCable)&nsdOptOutParam=true&qid=1796585684&sprefix=%2Caps%2C163&sr=8-1&th=1",
+      "store": "Amazon",
+      "info": "Choose Pure Black. A compact power bank for charging your devices on the go.",
+      "color": "#e9e6df"
+    },
+    {
       "id": "tripod",
       "mobileBeforeGroup": "desk",
       "name": "SmallRig 5877 tripod",
