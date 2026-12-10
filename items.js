@@ -61,6 +61,7 @@ window.CHRISTMAS_LIST = {
       "store": "Amazon",
       "info": "Choose 80 cm. For smooth camera moves and time-lapses.",
       "color": "#e6e9e1",
+      "salePrice": 260.99
     },
     {
       "id": "keyboard",
@@ -89,7 +90,7 @@ window.CHRISTMAS_LIST = {
       "store": "Amazon",
       "info": "Choose Black. An adjustable aluminum stand to raise the laptop screen to help posture.",
       "color": "#e8ece5",
-      "salePrice": 35.99
+      "salePrice": 29.98
     },
     {
       "id": "power-bank",
