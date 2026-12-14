@@ -2,7 +2,9 @@
    Set image to a local photo, or leave it empty for a text fallback.
    Use null for an unverified price. discountPercent adds a supplied discount
    without inventing a comparison price. Groups add a subtle border and
-   an optional note. mobileBeforeGroup moves a gift on two-column screens. */
+   an optional note. newItem adds the NEW badge and filter membership;
+   arrivesBeforeChristmas is a destination-specific delivery snapshot.
+   mobileBeforeGroup moves a gift on two-column screens. */
 window.CHRISTMAS_LIST = {
   "currency": "USD",
   "locale": "en-US",
@@ -14,8 +16,8 @@ window.CHRISTMAS_LIST = {
       "note": "Buy the keyboard and laptop stand together:"
     },
     {
-      "id": "filaments",
-      "name": "Printer hotends and filament",
+      "id": "printer-extras",
+      "name": "Buy with 3D printer",
       "note": "Only buy these if you’re also buying the 3D printer:"
     }
   ],
@@ -33,7 +35,8 @@ window.CHRISTMAS_LIST = {
       "info": "Choose the standalone A1 printer. A beginner-friendly 3D printer for turning ideas into real objects.",
       "color": "#e7e9e2",
       "favorite": true,
-      "salePrice": 259
+      "salePrice": 259,
+      "arrivesBeforeChristmas": true
     },
     {
       "id": "rc-truck",
@@ -47,7 +50,8 @@ window.CHRISTMAS_LIST = {
       "store": "The RC Shop",
       "info": "Choose Monster Truck / Red. A ready-to-run 1/16-scale brushless 4WD RC truck.",
       "color": "#eae4db",
-      "favorite": true
+      "favorite": true,
+      "arrivesBeforeChristmas": false
     },
     {
       "id": "camera-slider",
@@ -61,7 +65,24 @@ window.CHRISTMAS_LIST = {
       "store": "Amazon",
       "info": "Choose 80 cm. For smooth camera moves and time-lapses.",
       "color": "#e6e9e1",
-      "salePrice": 260.99
+      "salePrice": 260.99,
+      "arrivesBeforeChristmas": true
+    },
+    {
+      "id": "power-bank",
+      "mobileBeforeGroup": "desk",
+      "name": "Anker Nano Power bank",
+      "brand": "ANKER",
+      "category": "Power & charging",
+      "price": 49.99,
+      "image": "assets/power-bank.jpg",
+      "imageAlt": "Anker Nano Power bank with its charging cable",
+      "url": "https://www.amazon.com/Anker-Portable-Charger-Compatible-MacBook/dp/B0C9CJKCH3/ref=sr_1_1?crid=394HHVH7396ST&dib=eyJ2IjoiMSJ9.EP3hWaW2SNIFt0i9-Ktgdxv4N3FQDzuPGS62IwP4UUlwwvDEaNCADZv6gcXOi_HDph7qFDXX51nO1qk7X1P5O0k73yF-ZruPgNv7RhTTqtRj2Monb4gS1gKAlZqVyl8XIT5MZxj2g-NwYRQyp8vhfzekU6amlO2_OKjClp9XpPzYbvV6z60a2ZQEX2ISWvVG_D15UIJibloheZei-GF1ukDGTCezaCJ0K5iR-nQb7Og.JhwvXR9a-Inh7roX_6M0z_r2YaVX85zfbtHAUCo7wOs&dib_tag=se&keywords=Anker%2BNano%2BPower%2BBank%2B(30W%2C%2BBuilt-In%2BUSB-C%2BCable)&nsdOptOutParam=true&qid=1796585684&sprefix=%2Caps%2C163&sr=8-1&th=1",
+      "store": "Amazon",
+      "info": "Choose Pure Black. A compact power bank for charging your devices on the go.",
+      "color": "#e9e6df",
+      "newItem": true,
+      "arrivesBeforeChristmas": true
     },
     {
       "id": "keyboard",
@@ -75,7 +96,8 @@ window.CHRISTMAS_LIST = {
       "url": "https://www.lofree.co/products/flow-2-84-low-profile-mechanical-keyboard-for-mac?variant=48973423706331",
       "store": "Lofree",
       "info": "Choose Silver and 84 keys; a keyboard designed for Mac.",
-      "color": "#eeece6"
+      "color": "#eeece6",
+      "arrivesBeforeChristmas": false
     },
     {
       "id": "laptop-stand",
@@ -90,24 +112,26 @@ window.CHRISTMAS_LIST = {
       "store": "Amazon",
       "info": "Choose Black. An adjustable aluminum stand to raise the laptop screen to help posture.",
       "color": "#e8ece5",
-      "salePrice": 29.98
+      "arrivesBeforeChristmas": true
     },
+
     {
-      "id": "power-bank",
-      "name": "Anker Nano Power bank",
-      "brand": "ANKER",
-      "category": "Power & charging",
-      "price": 49.99,
-      "image": "assets/power-bank.jpg",
-      "imageAlt": "Anker Nano Power bank with its charging cable",
-      "url": "https://www.amazon.com/Anker-Portable-Charger-Compatible-MacBook/dp/B0C9CJKCH3/ref=sr_1_1?crid=394HHVH7396ST&dib=eyJ2IjoiMSJ9.EP3hWaW2SNIFt0i9-Ktgdxv4N3FQDzuPGS62IwP4UUlwwvDEaNCADZv6gcXOi_HDph7qFDXX51nO1qk7X1P5O0k73yF-ZruPgNv7RhTTqtRj2Monb4gS1gKAlZqVyl8XIT5MZxj2g-NwYRQyp8vhfzekU6amlO2_OKjClp9XpPzYbvV6z60a2ZQEX2ISWvVG_D15UIJibloheZei-GF1ukDGTCezaCJ0K5iR-nQb7Og.JhwvXR9a-Inh7roX_6M0z_r2YaVX85zfbtHAUCo7wOs&dib_tag=se&keywords=Anker%2BNano%2BPower%2BBank%2B(30W%2C%2BBuilt-In%2BUSB-C%2BCable)&nsdOptOutParam=true&qid=1796585684&sprefix=%2Caps%2C163&sr=8-1&th=1",
+      "id": "shelly-plug",
+      "name": "Shelly Smart Plug US Gen4",
+      "brand": "SHELLY",
+      "category": "Smart home",
+      "price": 24.99,
+      "image": "assets/shelly-plug.jpg",
+      "imageAlt": "Shelly Smart Plug US Gen4",
+      "url": "https://www.amazon.com/dp/B0G2YY8TCJ?th=1",
       "store": "Amazon",
-      "info": "Choose Pure Black. A compact power bank for charging your devices on the go.",
-      "color": "#e9e6df"
+      "info": "White. A smart plug with power metering, Wi-Fi, Bluetooth, Zigbee, Matter, and HomeKit compatibility.",
+      "color": "#e9e6df",
+      "newItem": true,
+      "arrivesBeforeChristmas": true
     },
     {
       "id": "tripod",
-      "mobileBeforeGroup": "desk",
       "name": "SmallRig 5877 tripod",
       "brand": "SMALLRIG",
       "category": "Photo & video",
@@ -118,6 +142,7 @@ window.CHRISTMAS_LIST = {
       "store": "Amazon",
       "info": "Carbon fiber with the fluid video head and Arca-type quick-release plate.",
       "color": "#e9e6df",
+      "arrivesBeforeChristmas": false
     },
     {
       "id": "sd-card",
@@ -130,7 +155,8 @@ window.CHRISTMAS_LIST = {
       "url": "https://www.amazon.com/dp/B07R8GSQ41?th=1",
       "store": "Amazon",
       "info": "Choose 256GB. Multiple are appreciated.",
-      "color": "#ece9e1"
+      "color": "#ece9e1",
+      "arrivesBeforeChristmas": false
     },
     {
       "id": "microsd",
@@ -144,6 +170,7 @@ window.CHRISTMAS_LIST = {
       "store": "Amazon",
       "info": "Choose the 128GB 3-pack. Used for my drone and X4",
       "color": "#ece9e1",
+      "arrivesBeforeChristmas": false
     },
     {
       "id": "watch",
@@ -157,6 +184,8 @@ window.CHRISTMAS_LIST = {
       "store": "Amazon",
       "info": "Light Grey. Literally the main reason I want this is because my current watch has the annoyingly loud buzz vibration and it's so loud and so annoying",
       "color": "#e8ece5",
+      "salePrice": 55,
+      "arrivesBeforeChristmas": false
     },
     // {
     //   "id": "earbuds",
@@ -172,33 +201,23 @@ window.CHRISTMAS_LIST = {
     //   "color": "#eeece6",
     //   "discountPercent": 30
     // },
-    // {
-    //   "id": "measure-tool",
-    //   "name": "Electronic Digital Caliper Measuring Tool",
-    //   "brand": "NEIKO",
-    //   "category": "Everyday tech",
-    //   "price": 27.99,
-    //   "image": "assets/measure-tool.jpg",
-    //   "imageAlt": "Electronic Digital Caliper Measuring Tool",
-    //   "url": "https://www.amazon.com/Neiko-01407A-Electronic-Digital-Stainless/dp/B000GSLKIW/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.4ex1pMTmqs26eeDbFiKptuK_KYDNLI6Nc-ZqxD-qyMOdsDKsgUER9zfE25B63nrrLxvdf3RonfsL5MVDp1pRv6_ysKLbgZxAhbDJZHAvJBrv1RDwGx5WY1fFAreSYUDnrvXUov5sc63TyNDxe1Ac0xlpaKBpDBh-3psTZu92H9OUAKQxm9YVJdMG7xwoLNGmxklZMFIlFjqXkcdbD8ffqNfGMafnWGdW3S5C4KKb8og.PB3VCEOO-UwwA3Wlrc_qklVaxuRHDRdkS45QrkdmOCI&dib_tag=se&keywords=NEIKO%2B01407A%2Bdigital%2Bcaliper&qid=1794783300&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1",
-    //   "store": "Amazon",
-    //   "info": "Choose 6in, stainless steel. Used to measure things quickly for 3d printing.",
-    //   "color": "#eeece6",
-    // },
-    // {
-    //   "id": "arm-clamp",
-    //   "name": "SmallRig Magic Arm Clamp",
-    //   "brand": "NOTHING",
-    //   "category": "Everyday tech",
-    //   "price": 20.99,
-    //   "image": "assets/clamp.jpg",
-    //   "imageAlt": "SmallRig Magic Arm Clamp",
-    //   "url": "https://www.amazon.com/SMALLRIG-Inches-Magic-Clamp-Threaded/dp/B087T4T8D5/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.t2fqLKGL0V_pXON6m7KoBNTFjPnqgP-ybE9Bc5YAGQ7MV2BnWFnhp10WhzLRJ4FzQpwDnJnJLKzZeCuqalpnniaj0Kyz9qsSY5m1iWNGvJ4tcA7K-TSXTXkNhyuxh6VZcafOv-muoP0TkPm1OwOTPo3EtvjfaI3gq5yfK73HYDCQ_85wfQqzbqnUzTqQ3Hd2unG5g1rWzPk9bsq6nImlSK6cbpG-Bi5tSYRhDXI9pjU.qY4z4LV82E5Kods1sQ9JmXlILxB2iALjBcVDKM591vI&dib_tag=se&keywords=SmallRig%2Bmagic%2Barm%2Bsuper%2Bclamp&qid=1794783482&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1",
-    //   "store": "Amazon",
-    //   "info": "Choose 9.8"+arm only. Used to clamp cameras, lights, microphones, etc onto a desk or other surface.",
-    //   "color": "#eeece6",
-    // },
-    // Add a power bank!!
+
+    {
+      "id": "arm-clamp",
+      "name": "SmallRig Magic Arm Clamp",
+      "brand": "SMALLRIG",
+      "category": "Photo & video",
+      "price": 21.99,
+      "image": "assets/arm-clamp.jpg",
+      "imageAlt": "SmallRig Magic Arm Clamp",
+      "url": "https://www.amazon.com/dp/B087T4T8D5?th=1",
+      "store": "Amazon",
+      "info": "Choose the clamp with the 9.8 in arm. Mount cameras, lights, microphones, and other gear to a desk or surface.",
+      "color": "#eeece6",
+      "newItem": true,
+      "arrivesBeforeChristmas": true
+    },
+
     {
       "id": "usb-adapter",
       "name": "Apple USB-C to USB adapter",
@@ -210,11 +229,28 @@ window.CHRISTMAS_LIST = {
       "url": "https://www.amazon.com/dp/B0DCHPT88G",
       "store": "Amazon",
       "info": "yup",
-      "color": "#eeece6"
+      "color": "#eeece6",
+      "arrivesBeforeChristmas": true
+    },
+    {
+      "id": "measure-tool",
+      "name": "Electronic Digital Caliper Measuring Tool",
+      "brand": "NEIKO",
+      "category": "Making things",
+      "group": "printer-extras",
+      "price": 27.99,
+      "image": "assets/measure-tool.jpg",
+      "imageAlt": "NEIKO electronic digital caliper measuring tool",
+      "url": "https://www.amazon.com/dp/B000GSLKIW?th=1",
+      "store": "Amazon",
+      "info": "Choose 6 in, stainless steel. Handy for measuring parts and checking 3D prints.",
+      "color": "#eeece6",
+      "newItem": true,
+      "arrivesBeforeChristmas": true
     },
     {
       "id": "hotends-kit",
-      "group": "filaments",
+      "group": "printer-extras",
       "name": "Bambu A1 hotends kit",
       "brand": "BAMBU LAB",
       "category": "Making things",
@@ -225,14 +261,15 @@ window.CHRISTMAS_LIST = {
       "url": "https://us.store.bambulab.com/products/multi-size-hotends-kit?id=759184871234007093",
       "store": "Bambu Lab",
       "info": "Choose A1 Series, 0.2 mm + 0.6 mm. This two-hotend kit adds options for fine details and larger prints.",
-      "color": "#ece9e1"
+      "color": "#ece9e1",
+      "arrivesBeforeChristmas": true
     },
     {
       "id": "filament-black",
       "name": "PLA Basic · Black",
       "brand": "BAMBU LAB",
       "category": "Making things",
-      "group": "filaments",
+      "group": "printer-extras",
       "price": 17.99,
       "image": "assets/filament-black.png",
       "imageAlt": "A printed sample showing Bambu Lab PLA Basic in Black",
@@ -240,13 +277,14 @@ window.CHRISTMAS_LIST = {
       "store": "Bambu Lab",
       "info": "Choose Black (10101), 1 kg, Filament with spool.",
       "color": "#e9e7e1",
+      "arrivesBeforeChristmas": true
     },
     {
       "id": "filament-white",
       "name": "PLA Matte · Ivory White",
       "brand": "BAMBU LAB",
       "category": "Making things",
-      "group": "filaments",
+      "group": "printer-extras",
       "price": 18.99,
       "image": "assets/filament-white.jpg",
       "imageAlt": "A printed sample showing Bambu Lab PLA Matte in Ivory White",
@@ -254,20 +292,22 @@ window.CHRISTMAS_LIST = {
       "store": "Bambu Lab",
       "info": "Choose Ivory White (11100), 1 kg, Filament with spool.",
       "color": "#eeece6",
+      "arrivesBeforeChristmas": true
     },
     {
       "id": "filament-grey",
       "name": "PLA Basic · Blue Grey",
       "brand": "BAMBU LAB",
       "category": "Making things",
-      "group": "filaments",
+      "group": "printer-extras",
       "price": 14.99,
       "image": "assets/filament-grey.png",
       "imageAlt": "A printed sample showing Bambu Lab PLA Basic in Blue Grey",
       "url": "https://us.store.bambulab.com/products/pla-basic-filament?id=40475106869384",
       "store": "Bambu Lab",
       "info": "Choose Blue Grey (10602), 1 kg, Refill. Get the normal filament refill without a spool.",
-      "color": "#e7e9e4"
+      "color": "#e7e9e4",
+      "arrivesBeforeChristmas": true
     }
   ]
 };
