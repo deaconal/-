@@ -82,7 +82,7 @@
       <div class="gift-media">
         <a class="gift-image" href="${escape(safeURL(item.url))}" target="_blank" rel="noopener noreferrer" aria-label="Shop ${escape(item.name)}${item.store ? ` at ${escape(item.store)}` : ''} (opens in a new tab)">
           ${imageMarkup(item)}
-          <span class="gift-badges">${item.favorite ? '<span class="badge badge-top">A top wish ✧</span>' : ''}${discount ? `<span class="badge badge-sale">${discount}% off</span>` : ''}</span>
+          <span class="gift-badges">${item.newItem ? '<span class="badge badge-new">NEW</span>' : ''}${item.favorite ? '<span class="badge badge-top">A top wish ✧</span>' : ''}${discount ? `<span class="badge badge-sale">${discount}% off</span>` : ''}</span>
         </a>
         <button class="save-button" data-save="${escape(item.id)}" aria-pressed="${isSaved}" aria-label="${isSaved ? 'Unsave' : 'Save'} ${escape(item.name)}">${icon('heart')}</button>
       </div>
@@ -120,7 +120,7 @@
   }
 
   function render() {
-    const visible = orderedItems().filter(item => activeFilter === 'top' ? item.favorite : activeFilter === 'saved' ? saved.has(item.id) : true);
+    const visible = orderedItems().filter(item => activeFilter === 'new' ? item.newItem : activeFilter === 'arrives' ? item.arrivesBeforeChristmas === true : true);
     revealObserver?.disconnect();
     const renderedGroups = new Set();
     $('#gift-grid').innerHTML = visible.map((item, index) => {
@@ -133,11 +133,9 @@
       return `<div class="gift-group${members.length > 2 ? ' wide-group' : ''} reveal" data-group="${escape(group.id)}" role="group" aria-label="${escape(group.name || 'Related gifts')}"${group.note ? ` aria-describedby="${escape(noteId)}"` : ''} style="--group-columns:${Math.min(members.length, 3)}">${group.note ? `<p class="group-note" id="${escape(noteId)}">${escape(group.note)}</p>` : ''}<div class="group-grid">${members.map((member, position) => cardMarkup(member, position)).join('')}</div></div>`;
     }).join('');
     $('#result-count').textContent = `${visible.length} ${visible.length === 1 ? 'wish' : 'wishes'}`;
-    $('#saved-count').textContent = saved.size ? saved.size : '';
     $('#empty-state').hidden = visible.length !== 0;
-    const isSavedView = activeFilter === 'saved';
-    $('#empty-title').textContent = isSavedView ? 'A little room for a favorite.' : 'More wishes on the way.';
-    $('#empty-message').textContent = isSavedView ? 'Tap the heart on a gift to keep it here. Saved on this device, just for you.' : 'Try the full list for a few more gift ideas.';
+    $('#empty-title').textContent = activeFilter === 'new' ? 'No new items right now.' : activeFilter === 'arrives' ? 'No gifts are marked to arrive before Christmas yet.' : 'More wishes on the way.';
+    $('#empty-message').textContent = activeFilter === 'arrives' ? 'Delivery estimates vary by address and can change. Confirm the date with the store before ordering.' : activeFilter === 'new' ? 'New additions will show up here.' : 'Try the full list for a few more gift ideas.';
     document.querySelectorAll('[data-filter]').forEach(button => {
       const active = button.dataset.filter === activeFilter;
       button.classList.toggle('active', active);
@@ -169,19 +167,11 @@
     let persisted = true;
     try { localStorage.setItem(storageKey, JSON.stringify([...saved])); } catch { persisted = false; }
     haptic();
-    if (activeFilter === 'saved') {
-      const oldIndex = [...$('#gift-grid').querySelectorAll('[data-save]')].indexOf(button);
-      render();
-      const remaining = $('#gift-grid').querySelectorAll('[data-save]');
-      (remaining[Math.min(oldIndex, remaining.length - 1)] || $('[data-filter="saved"]')).focus({ preventScroll: true });
-    } else {
-      button.setAttribute('aria-pressed', saved.has(id));
-      button.setAttribute('aria-label', `${saved.has(id) ? 'Unsave' : 'Save'} ${item.name}`);
-      $('#saved-count').textContent = saved.size || '';
-      if (saved.has(id) && !motion.matches && button.animate) button.querySelector('.icon').animate([
-        { transform: 'scale(1)' }, { transform: 'scale(1.4)', offset: .45 }, { transform: 'scale(1.05)' }
-      ], { duration: 420, easing: 'cubic-bezier(.2,.8,.3,1)' });
-    }
+    button.setAttribute('aria-pressed', saved.has(id));
+    button.setAttribute('aria-label', `${saved.has(id) ? 'Unsave' : 'Save'} ${item.name}`);
+    if (saved.has(id) && !motion.matches && button.animate) button.querySelector('.icon').animate([
+      { transform: 'scale(1)' }, { transform: 'scale(1.4)', offset: .45 }, { transform: 'scale(1.05)' }
+    ], { duration: 420, easing: 'cubic-bezier(.2,.8,.3,1)' });
     toast(saved.has(id) ? (persisted ? 'Saved on this device. A little idea for later.' : 'Saved for this visit. Device storage is unavailable.') : 'Removed from your saved wishes.');
   });
   window.addEventListener('storage', event => {
