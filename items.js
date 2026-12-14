@@ -202,21 +202,21 @@ window.CHRISTMAS_LIST = {
     //   "discountPercent": 30
     // },
 
-    {
-      "id": "arm-clamp",
-      "name": "SmallRig Magic Arm Clamp",
-      "brand": "SMALLRIG",
-      "category": "Photo & video",
-      "price": 21.99,
-      "image": "assets/arm-clamp.jpg",
-      "imageAlt": "SmallRig Magic Arm Clamp",
-      "url": "https://www.amazon.com/dp/B087T4T8D5?th=1",
-      "store": "Amazon",
-      "info": "Choose the clamp with the 9.8 in arm. Mount cameras, lights, microphones, and other gear to a desk or surface.",
-      "color": "#eeece6",
-      "newItem": true,
-      "arrivesBeforeChristmas": true
-    },
+    // {
+    //   "id": "arm-clamp",
+    //   "name": "SmallRig Magic Arm Clamp",
+    //   "brand": "SMALLRIG",
+    //   "category": "Photo & video",
+    //   "price": 21.99,
+    //   "image": "assets/arm-clamp.jpg",
+    //   "imageAlt": "SmallRig Magic Arm Clamp",
+    //   "url": "https://www.amazon.com/dp/B087T4T8D5?th=1",
+    //   "store": "Amazon",
+    //   "info": "Choose the clamp with the 9.8 in arm. Mount cameras, lights, microphones, and other gear to a desk or surface.",
+    //   "color": "#eeece6",
+    //   "newItem": true,
+    //   "arrivesBeforeChristmas": true
+    // },
 
     {
       "id": "usb-adapter",
