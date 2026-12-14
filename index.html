@@ -34,7 +34,8 @@
       </section>
       <section class="wishlist wrap" id="wishlist" aria-labelledby="list-title">
         <div class="section-heading"><div><h2 id="list-title">The wish list</h2></div><button class="text-button" id="surprise-open"><svg class="icon" aria-hidden="true"><use href="#i-gift"/></svg><span>Pick for me</span></button></div>
-        <div class="list-bar"><div class="category-row" role="group" aria-label="Filter wishes"><button class="category-button active" data-filter="all" aria-pressed="true">All wishes</button><button class="category-button" data-filter="top" aria-pressed="false">Top wishes <span aria-hidden="true">✧</span></button><button class="category-button" data-filter="saved" aria-pressed="false">Saved <span id="saved-count"></span></button></div><span id="result-count" role="status" aria-live="polite"></span></div>
+        <div class="list-bar"><div class="category-row" role="group" aria-label="Filter gifts"><button class="category-button active" data-filter="all" aria-pressed="true">All wishes</button><button class="category-button" data-filter="new" aria-pressed="false">NEW items</button><button class="category-button" data-filter="arrives" aria-pressed="false">Arrives before Christmas</button></div><span id="result-count" role="status" aria-live="polite"></span></div>
+        <p class="sort-note">Items are listed from most wanted to least wanted.</p>
         <div class="gift-grid" id="gift-grid"></div>
         <div class="empty-state" id="empty-state" hidden><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><h3 id="empty-title">A little room for a favorite.</h3><p id="empty-message">Tap the heart on a gift to keep it here. Saved on this device, just for you.</p><button class="text-button" id="reset-filter">See all wishes <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button></div>
       </section>
