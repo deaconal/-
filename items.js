@@ -36,7 +36,7 @@ window.CHRISTMAS_LIST = {
       "color": "#e7e9e2",
       "favorite": true,
       "salePrice": 259,
-      "arrivesBeforeChristmas": true
+      "arrivesBeforeChristmas": false
     },
     {
       "id": "rc-truck",
@@ -264,7 +264,7 @@ window.CHRISTMAS_LIST = {
       "store": "Bambu Lab",
       "info": "Choose A1 Series, 0.2 mm + 0.6 mm. This two-hotend kit adds options for fine details and larger prints.",
       "color": "#ece9e1",
-      "arrivesBeforeChristmas": true
+      "arrivesBeforeChristmas": false
     },
     {
       "id": "filament-black",
@@ -280,7 +280,7 @@ window.CHRISTMAS_LIST = {
       "store": "Bambu Lab",
       "info": "Choose Black (10101), 1 kg, Filament with spool.",
       "color": "#e9e7e1",
-      "arrivesBeforeChristmas": true
+      "arrivesBeforeChristmas": false
     },
     {
       "id": "filament-white",
@@ -296,7 +296,7 @@ window.CHRISTMAS_LIST = {
       "store": "Bambu Lab",
       "info": "Choose Ivory White (11100), 1 kg, Filament with spool.",
       "color": "#eeece6",
-      "arrivesBeforeChristmas": true
+      "arrivesBeforeChristmas": false
     },
     {
       "id": "filament-grey",
@@ -312,7 +312,7 @@ window.CHRISTMAS_LIST = {
       "store": "Bambu Lab",
       "info": "Choose Blue Grey (10602), 1 kg, Refill. Get the normal filament refill without a spool.",
       "color": "#e7e9e4",
-      "arrivesBeforeChristmas": true
+      "arrivesBeforeChristmas": false
     }
   ]
 };
